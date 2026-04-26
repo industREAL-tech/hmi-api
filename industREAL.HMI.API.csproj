@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+		  <TargetFramework>net8.0</TargetFramework>
+		  <PackageId>industREAL.HMI.API</PackageId>
+		  <Version>0.0.8</Version>
+		  <TargetFramework>net8.0</TargetFramework>
+		  <ImplicitUsings>enable</ImplicitUsings>
+		  <Nullable>enable</Nullable>
+		  <Authors>industREAL</Authors>
+		  <Description>industREAL HMI/IPC device control API</Description>
+		  <IsPackable>true</IsPackable>
+		  <PackProjectReferences>true</PackProjectReferences>
+
+  </PropertyGroup>
+
+</Project>
