@@ -19,8 +19,8 @@
     <Copyright>Copyright © 2026 industREAL.tech Ltd</Copyright>
     <PackageLicenseExpression>LGPL-3.0-only</PackageLicenseExpression>
     <RepositoryType>git</RepositoryType>
-    <RepositoryUrl>https://git.industreal.tech/industreal.hmi/api</RepositoryUrl>
-    <PackageProjectUrl>https://git.industreal.tech/industreal.hmi/api</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/industREAL-tech/hmi-api</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/industREAL-tech/hmi-api</PackageProjectUrl>
     <PackageTags>industREAL;HMI;IPC;device-control;API</PackageTags>
     <DebugType>embedded</DebugType>
     <Deterministic>true</Deterministic>
